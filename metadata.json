@@ -1,0 +1,8 @@
+{
+  "name": "Hato VN-JP",
+  "description": "Real-time minimalist voice translator between Vietnamese and Japanese optimized for mobile.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
